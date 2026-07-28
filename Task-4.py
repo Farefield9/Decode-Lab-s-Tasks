@@ -1,3 +1,5 @@
+# GENERAL KNOWLEDGE QUIZ
+
 questions = [
     {
         "question": "1. What is the capital of India?",
