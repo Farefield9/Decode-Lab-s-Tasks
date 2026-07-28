@@ -1,3 +1,5 @@
+# EXPENSE TRACKER
+
 expenses = []
 
 while True:
